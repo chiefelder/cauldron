@@ -1,0 +1,12 @@
+handle,stripes,triangle,3
+lid,stripes,triangle,2
+handle,dark,triangle,1
+lid,stripes,square,3
+plain,dark,triangle,2
+lid,stripes,triangle,3
+handle,dots,square,2
+handle,stripes,triangle,1
+plain,dark,square,3
+handle,stripes,ellipse,2
+plain,dots,triangle,2
+plain,stripes,square,3
